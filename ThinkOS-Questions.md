@@ -1,6 +1,7 @@
 #Chapter One
 
 **1) Give an example of a feature common in interpreted languages that is rare in compiled languages.**
+Interpreted languages support dynamic types, a feature that's absent in compiled languages. Compiled languages are limited to static types. In other words, in interpreted languages, the type of variable is assigned during run-time while in compiled languages, the variable is assigned at compile time
 
 **2) Name two advantages of static typing over dynamic typing.**
 

@@ -21,6 +21,8 @@ Turning off optimization makes debugging easier. It also reduces the the compila
 
 **5) When you run gcc with -S, why might the results look different on different computers?**
 
+Running gcc with -S flag tells the program to generate a human readable assembly code that is different based on the machine you're using. The output code file is stored in .s file i.e. hello.s. 
+
 **6) If you spell a variable name wrong, or if you spell a function name wrong, the error messages you get might look very different. Why?**
 
 **7) What is a segmentation fault?**

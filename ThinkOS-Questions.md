@@ -12,6 +12,8 @@ Static typing (compiled languages) also save space and memory as variable types 
 
 **3) Give an example of a static semantic error.**
 
+int name = "Cleophas"
+
 **4) What are two reasons you might want to turn off code optimization?**
 
 **5) When you run gcc with -S, why might the results look different on different computers?**

@@ -6,6 +6,10 @@ Interpreted languages support dynamic types, a feature that's absent in compiled
 
 **2) Name two advantages of static typing over dynamic typing.**
 
+Static typing (compiled languages) generally run faster than dynamic (interpreted languages) because error checking in static typing don't happen at run time. 
+
+Static typing (compiled languages) also save space and memory as variable types are declared at compile time. In dynamic languages, variable names are stored in memory while the program runs and are often accessible by the program. 
+
 **3) Give an example of a static semantic error.**
 
 **4) What are two reasons you might want to turn off code optimization?**

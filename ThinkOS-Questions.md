@@ -16,6 +16,9 @@ int name = "Cleophas"
 
 **4) What are two reasons you might want to turn off code optimization?**
 
+Turning off optimization makes debugging easier. It also reduces the the compilation time. 
+
+
 **5) When you run gcc with -S, why might the results look different on different computers?**
 
 **6) If you spell a variable name wrong, or if you spell a function name wrong, the error messages you get might look very different. Why?**

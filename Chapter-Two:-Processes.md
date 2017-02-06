@@ -6,7 +6,7 @@ Virtualization is a process of creating a desirable illusion. A real world examp
 
 **2) What is the difference between a program and a process?**
 
-A process is a running program/ program in execution. It contains the text of a program, the data associated with the program, the state of any pending input/output operations and the hardware state of the program (data stored in registers, status information, and the program counter - indicates which program is currently running). On the other hand, a program is a set of instructions to perform a specific task and a process is entirely dependent on the execution of a program. 
+A process is a running program/ program in execution. It contains the text of a program, the data associated with the program, the state of any pending input/output operations and the hardware state of the program (data stored in registers, status information, and the program counter - indicates which program is currently running). On the other hand, a program is a set of instructions that perform a specific task and a process is entirely dependent on the execution of a program. 
 
 **3) What is the primary purpose of the process abstraction? What illusion does the process abstraction create?**
 

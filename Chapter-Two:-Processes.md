@@ -10,6 +10,8 @@ A process is a running program/ program in execution. It contains the text of a 
 
 **3) What is the primary purpose of the process abstraction? What illusion does the process abstraction create?**
 
+Process abstraction help in simplifying something complicated. It allows users and other programmers to use powerful and complicated systems without having to know the details of their implementation. It gives the user the illusion that the their programs are running uninterrupted and ensures that as a user, you do not need to know the details of a particular software. 
+
 **4) What is the kernel?**
 
 **5) What is a daemon?**

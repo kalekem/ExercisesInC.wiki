@@ -18,5 +18,6 @@ Kernel is the part of the operating system that is responsible for core capabili
 It is also responsible for process, task, memory and disk management and is the part of the operating system that loads first and remains in the main memory.
 
 **5) What is a daemon?**
+
 Daemon is process that runs in the background and provide the operating system services. 
 

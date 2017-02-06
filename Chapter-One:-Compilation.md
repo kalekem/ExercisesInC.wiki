@@ -25,6 +25,8 @@ Running gcc with -S flag tells the program to generate a human readable assembly
 
 **6) If you spell a variable name wrong, or if you spell a function name wrong, the error messages you get might look very different. Why?**
 
+The error messages might be different because the steps in the compilation process that are linked together closely to the error may not be correct. 
+
 **7) What is a segmentation fault?**
 
 It's an error that happens when you try to read or write from an incorrect location in memory

@@ -14,4 +14,7 @@ Process abstraction help in simplifying something complicated. It allows users a
 
 **4) What is the kernel?**
 
+Kernel is the part of the operating system that is responsible for core capabilities such as creating threads etc. 
+It is also responsible for process, task, memory and disk management and is the part of the operating system that loads first and remains in the main memory.
+
 **5) What is a daemon?**
